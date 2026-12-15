@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta>Contador</title>
+    </head>
+<body>
+    
+    <h1>Contador</h1>
+    <p id="contador">0</p>
+   <button id="subir" onclick="incrementar()">
+    Incrementar
+   </button>
+    <button id="bajar" onclick="decrementar()">
+     Decrementar
+     <script>
+        let contador = 0;
+        
+
+        function incrementar() {
+            contador++;
+            document.getElementById("contador").innerHTML=contador;
+            if (contador == 10) {
+                document.getElementById("subir").hidden = true;
+                 document.getElementById("bajar").hidden = false;
+
+            }
+        }
+
+        function decrementar() {
+            contador--;
+            document.getElementById("contador").innerHTML=contador;
+            if (contador == 0) {
+                document.getElementById("bajar").hidden = true;
+                document.getElementById("subir").hidden = false;
+            }   
+
+        }
+
+    </script>
+</body>
+</html>
